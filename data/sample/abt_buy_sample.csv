@@ -1,0 +1,11 @@
+pair_id,left_name,right_name,label,observation
+1,speck toughskin black case for 4th generation ipod nano nn4tsblk,4g nano toughskin black nn4-ts-blk,1,Abbreviation ('4th generation' vs '4g') and reordered tokens; model number matches after punctuation normalization
+2,sony vaio aw series titanium grey notebook computer vgnaw110jh,sony vaio aw110j/h notebook vgnaw110j/h,1,Descriptive tokens dropped in Table B; model number differs only by punctuation
+3,panasonic black 1080p up-conversion dvd recorder and vhs combo player dmrea38vk,panasonic dmr-ea38vk dvd/vcr combo,1,Missing descriptive tokens in Table B; 'vhs' vs 'vcr' synonym with matching model number
+4,sony vaio lv series silver all-in-one desktop computer vgclv140j,sony vaio lv140j desktop vgc-lv140j,1,Reordered tokens; model number matches after punctuation normalization
+5,samsung dlp tv stand in black tr72bx,samsung tr72b tv stand,1,Model suffix differs (tr72bx vs tr72b) yet the pair is a true match
+6,sony silver minidv handycam camcorder dcrhc52,sony minidv head cleaner dvm12cld,0,Shared brand and 'minidv' term but different product type
+7,canon eos 40d digital slr camera and 28-135mm lens eos40d28135,canon eos rebel xs digital slr camera with ef-s 18-55mm 1:3.5 -5.6 is lens black 2762b003,0,Same brand and category; different camera model and lens bundle
+8,sony 26 ' bravia m-series black lcd flat panel hdtv kdl26m4000,sony 42in bravia lcd v-series 1080p hdtv kdl42v4100,0,Same brand and product family; different screen size and series
+9,nikon coolpix s550 blue 10.0 megapixels compact digital camera coolpixs550cb,nikon digital camera leather case 5811,0,Same brand; camera vs accessory (hard negative)
+10,speck seethru pink hard shell case for macbook air mbapnksee,speck products seethru case for apple 13 ' macbook mb13-clr-see-v2,0,Same product family; different color and model with high lexical overlap
