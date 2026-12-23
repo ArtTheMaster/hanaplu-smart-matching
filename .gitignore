@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Databases & Large Local Models
+*.db
+*.sqlite3
+models/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.pytest_cache/
+
+# Local raw datasets (retrieved on demand; committed evidence lives in data/sample/)
+data/raw/abt_buy/*.csv
